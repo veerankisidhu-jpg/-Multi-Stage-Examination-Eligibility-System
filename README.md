@@ -1,6 +1,7 @@
 # -Multi-Stage-Examination-Eligibility-System
-# Multi-Stage Examination Eligibility System
-
+ Name:V.Siva Sambhavi 
+ Roll number:N26V01A0389
+ section:05 
 ## Project Description
 
 The Multi-Stage Examination Eligibility System is a Python-based application that determines whether a student is eligible to appear for a final examination.
